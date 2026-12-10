@@ -33,3 +33,29 @@ The financial dataset is a course dataset. The proposed workflow and AI applicat
 - Final executive consulting presentation.
 - Presentation recording.
 - Supporting lab artifacts and project documentation.
+## Project Deliverables
+
+### 1. Tableau Analysis
+This section contains the financial analysis and Tableau dashboard.
+
+- Tableau Workbook: `Part2_WOC_Dashboard.twbx`
+- Dashboard Screenshot: `屏幕截图 2026-12-10 214819.png`
+- ROI analysis and financial performance findings.
+
+### 2. Consulting Memo
+This section contains the consulting memo and strategic recommendations for the WOC Finance Decision-Support Project.
+
+- Consulting Memo: `Consulting Memo.docx`
+- Business problem analysis.
+- Strategic recommendations.
+
+## Repository Structure
+
+| Folder | Description |
+|---|---|
+| 01_Tableau_Analysis | Tableau dashboard and financial analysis |
+| 02_Consulting_Memo | Consulting memo and recommendations |
+
+## Project Purpose
+
+The purpose of this repository is to document the development of an AI-supported financial decision-support solution for WOC, including its analysis, proposed solutions, and strategic recommendations.
